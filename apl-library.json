@@ -1,0 +1,20 @@
+{
+  "name": "spylls",
+  "package": "spylls",
+  "version": "1.0.0",
+  "title": "مكتبة spylls — مكتبة spylls للغة APL للغة APL",
+  "description": "مكتبة spylls للغة APL. كلمات عربية للغة APL تلف حزمة spylls.",
+  "entry": "spylls_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spylls"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spylls"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spylls"
+}
