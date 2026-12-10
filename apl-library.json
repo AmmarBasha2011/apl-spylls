@@ -3,7 +3,7 @@
  "package": "spylls",
  "version": "1.0.0",
  "title": "مكتبة spylls للغة APL",
- "description": "مكتبة spylls للغة APL. كلمات عربية للغة APL تلف حزمة spylls.",
+ "description": "تدقيق إملائي بقواعد Hunspell بأسماء عربية: القواميس والاشتقاق.",
  "entry": "spylls_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
